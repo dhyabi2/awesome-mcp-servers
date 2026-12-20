@@ -1,0 +1,7 @@
+{
+  "name": "nano-mcp",
+  "url": "https://github.com/dhyabi2/nano-mcp",
+  "category": "finance",
+  "transport": "stdio",
+  "description": "Pay-per-call MCP server and SDK for Nano (XNO): the server quotes a price, verifies the on-chain payment through rpc.nano.to and then serves the call, and the bundled SDK lets an agent hold XNO and pay. Read-only tools work unconfigured; payment addresses need `NANO_PAYMENT_MASTER_SECRET`. Install: `pip install \"nano-mcp @ git+https://github.com/dhyabi2/nano-mcp@v0.1.0\"`"
+}
